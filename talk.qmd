@@ -1,0 +1,517 @@
+---
+execute:
+  echo: true
+format:
+  revealjs:
+    width: 1245
+    height: 700
+    menu: false
+    controls: true
+    transition: fade
+    auto-stretch: false
+    embed-resources: false
+    toc: false
+    center: true
+    slide-number: true
+    preview-links: false
+    theme:
+        - simple
+filters: 
+  - pyodide
+---
+
+## Construir, compartir y conectar
+### Mi viaje con Streamlit, Python Chile y Storytelling
+### Sebastián Flores
+
+::: {.notes}
+To open the speaker notes, press "S" on the slides.
+::: 
+
+---
+
+## [.]{style="color:white"}
+
+::: columns
+::: {.column width="70%" .center}
+#### Streamlit, Python Chile and Storytelling
+### Stumbling on an empiric formula for serendipity
+### Sebastián Flores, 2025/11/11 @ Checkr
+:::
+::: {.column width="20%" .center}
+![](images/4-leaf-clover.png){fig-align="center"}
+:::
+:::
+
+---
+
+## Who am I
+
+::: columns
+::: {.column width="30%"}
+![](images/seba_avatar_gmail.png){fig-align="center"}
+:::
+::: {.column width="70%" .fragment .center}
+* Chief Technology Officer at uPlanner  
+* Volunteer at Python Chile (president)
+* Volunteer at IADevs (co-founder)
+
+[Most of it has happened (by chance) on the last 5 years. ]{.fragment style="color:gray;"} [This talk (hopefully) will explain how.]{.fragment style="color:gray;"}  
+:::
+:::
+
+---
+
+## About this talk
+
+I rarely talk about myself. This will be an experiment.    
+(I usually do technical presentations around Python libraries)
+
+. . .
+
+```{pyodide-python}
+list_1 = ['I', 'can', 'even', 'execute', '\U0001f40d', 'code']
+list_2 = ["I'm", "a", "serious", 'person!']
+print(" ".join(list_1) + ", " + " ".join(list_2))
+```
+
+
+
+::: {.notes}
+I've given talks on several different technical domains, but today I want to do something different. 
+I want to share some stories and a formula.
+:::
+
+---
+
+## How to win at the roulette?
+
+![](images/roulette.webp){fig-align="center" width=500px}
+
+. . .
+
+Buy as much numbers as you can!
+
+::: {.notes}
+Imagine you are forced to play at the roulette. 
+How could you maximize your odds at winning?
+Buy as much numbers as you can!
+There is no guarantee of winning, but is the best strategy to win!
+:::
+
+---
+
+##### How to increase your luck surface?
+### Formula for Serendipity 
+
+[Learning]{.fragment style="font-size:2em"} [, Building]{.fragment style="font-size:2em"} [ & Sharing]{.fragment style="font-size:2em"}
+
+---
+
+## The concept of Luck Surface
+
+::: columns
+::: {.column width="50%"}
+![](images/luck_surface.webp){fig-align="center"}
+:::
+::: {.column width="50%" .fragment .center}
+Luck, serendipity, success, ...
+
+To have more "luck", you need to grow the surface exposed to new opportunities!
+:::
+:::
+
+
+::: {.notes}
+There is this concept I love: "luck surface".
+
+Luck, serendipity, "Success"
+
+It's not that some people have more luck than others. It's just that they have more "tickets". 
+
+You need to grow your "luck surface". 
+:::
+
+--- 
+
+I think the actual formula needs the 3 elements:
+
+::: {.incremental}
+* ~~Learn~~ - Build - Share : [Snake-oil Salesman]{.fragment style="color:red"}
+* Learn - ~~Build~~ - Share : [Armchair intellectual]{.fragment style="color:red"}
+* Learn - Build - ~~Share~~ : [Caveman genius]{.fragment style="color:red"}
+::: 
+
+---
+
+## I'm a very lucky person:
+
+* Mathematical Engineering [at UTFSM, Chile]{style="color:gray;"}
+* MSc Numerical Mechanics [at École Polytechnique, France]{style="color:gray;"}
+* MSc Mathematical and Computational Engineering [at Stanford University, USA]{style="color:gray;"}
+
+[Opportunities came naturally one after the other...]{.fragment}
+
+---
+
+I was applying the formula without knowing!
+
+* I was learning
+* I was doing things
+* I was sharing while teaching and being on campus
+
+---
+
+Then... [the _"unlucky"_ 5 years...]{.fragment} 
+
+::: {.notes}
+After studying, came the "no luck" years.  
+
+I felt stuck. Stagnated. Dry.
+
+Know, I know what was happening:  
+
+I kept learning.  
+
+I kept building.  
+
+But I was not sharing it because I was on "work-mode". Too official. Too narrow minded.
+:::
+
+---
+
+Raise your hand:
+
+::: {.incremental}
+* Who has a personal pet project?
+* Who attended a conference on 2025?
+* Who has given a talk at a conference on 2025?
+* Who helped organize a conference on 2025?
+:::
+
+---
+
+You are not probably not maximizing your **luck surface**...
+
+---
+
+## The bucket list reflection
+
+::: columns
+::: {.column width="30%"}
+![](images/bucket_list.webp){fig-align="center"}
+:::
+::: {.column width="70%" .fragment .center}
+On 2019 I had +10 years using python and numpy, but I had never attended a Python Conference.  
+I had a profound "impostor syndrome" about attending PyCon!
+:::
+:::
+
+
+::: {.notes}
+On 2019's new years eve I reflected: what was the top item on my bucket list? 
+Bucket list is the list of things you want to do before dying. 
+For me: it was participating on a Python Conference. I had heard about them, but never attended one. 
+:::
+
+---
+
+## And then PyCon Colombia 2020
+
+::: columns
+::: {.column width="50%" .center}
+![](images/pycon_col_1.png){fig-align="center"}
+The dream
+:::
+::: {.column width="50%" .fragment .center}
+![](images/pycon_col_2.png){fig-align="center"}
+What ended up happening!
+:::
+:::
+
+::: {.notes}
+I googled and bought a ticket for PyCon Colombia before even knowing how I would get there. 
+A couple of days later, I said to myself: all in, and even submitted a talk. 
+The talk was accepted.  
+:::
+
+---
+
+Participating on PyCon Colombia 2020 was great:
+
+* A wholesome (all-paid) last travel before covid lockdown
+* Met lots of interesting people!
+* Realized others were also interested on Jupyter Notebook + RISE.
+
+::: {.notes}
+I convinced my company to send me to Colombia to visit clients, and got paid for everything.  
+My ticket was reimbursed.  
+I ended up enjoyig a great conference (even won a prize on a coding contest) without spending a single peso.  
+It was neved about money. It was about mindset.
+:::
+
+---
+
+::: columns
+::: {.column width="40%" .center}
+I had mastered the learn and built.  
+But I was missing the _sharing_ part of the formula!  
+I was actually become quite the expert on jupyter notebook + RISE!
+:::
+::: {.column width="60%" .center}
+![](images/rise.gif){fig-align="center"}
+
+[But I wasn't **sharing**, so I had no idea! I thought everyone knew about it!]{.fragment}
+:::
+:::
+
+---
+
+![](images/streamlit-logo.png){fig-align="center" width="400px"}
+
+::: columns
+::: {.column width="50%" .center}
+During the covid lockdown, I participated on PyCon Argentina and PyCon Latam.  
+At one of these PyCon forums someone commented about a new python library called **streamlit**. 
+:::
+::: {.column width="50%" .fragment .center}
+![](images/streamlit.png){fig-align="center"}
+:::
+:::
+
+[I installed streamlit and fall in love immediatly.]{.fragment}
+
+---
+
+This was early 2021, and I saw two opportunities:
+
+- There were no other talks about streamlit on Spanish
+- I could explain streamlit using the library to build the slides!
+
+![](images/pyconchile2021.gif){fig-align="center" width="800px" .fragment}
+
+::: {.notes}
+I wasn't an expert at streamlit, but I saw that no-one had presented streamlit at a PyCon, so I did it .
+At PyDay Chile 2021 (online), I gave the talk "Streamlit: mas facil que tabla del uno".
+
+I spent weeks working on the presentation. I realized that the only way to truly show demonstrate how interactive the streamlit library was,
+was to use streamlit to show streamlit.
+So I created a website with a page for each "slide" and use it to show the code and what it did. 
+I was very proud.
+:::
+
+---
+
+##  The hesitation...
+
+After the talk, I shared the app and the video on twitter tagging @streamlit.
+
+I hate bragging or self-promote, but I thought they might like it.
+
+---
+
+### The domino effect
+
+::: {.fragment}
+* Got invited to participate on [Streamlit's Creator program]{style="color:red"}
+* Got invited to participate on [Python Chile organization]{style="color:blue"}
+:::
+
+[It still amazes me how a single talk had such a large effect on my life!]{.fragment}
+
+---
+
+### The streamlit effect:  
+
+::: {.fragment}
+* Won 2 (internal) hackathons at streamlit
+* Inspired them to create the multi-pages functionality
+* Wrote 3 articles on their blog
+* Became the "streamlit expert" at my company
+:::
+
+---
+
+### With Python Chile:  
+
+::: columns
+::: {.column width="40%" .center}
+![](images/pyconchile2023.jpg){fig-align="center"}
+:::
+::: {.column .center style="font-size:.8em"}
+* PyCon Santiago 2022
+* PyDay Valparaíso 2023, and PyCon Valparaíso 2023 + **keynote** presentation!
+* PyDay Valparaíso 2024, PySchool 2024, and PyCon Santiago 2024
+* PyDay Valparaíso 2025, PySchool 2025, and PyCon Viña del Mar 2025
+* Got voted as president this year!
+:::
+:::
+
+---
+
+### About Python Chile
+
+
+::: columns
+::: {.column width="50%" .center}
+![](images/python_chile.png){fig-align="center"}
+:::
+::: {.column width="50%" .center}
+* Site: http://pythonchile.cl/ 
+* LinkedIn: Python Chile
+* IG & X: @pythonchiledev
+* Youtube: Python Chile
+:::
+:::
+
+---
+
+### Volunteering
+
+
+::: columns
+::: {.column width="50%" .center}
+![](images/qr.jpeg){fig-align="center"}
+:::
+::: {.column width="50%" .center}
+* Site: http://pythonchile.cl/ 
+* LinkedIn: Python Chile
+* IG & X: @pythonchiledev
+* Youtube: Python Chile
+:::
+:::
+
+---
+
+### About the events!
+
+::: columns
+::: {.column width="65%" .center}
+* **PyDay**: Local-community building conference. As many cities as possible.
+* **PyCon**: Official yearly conference with a 1 on-side and 1 online. One city.
+* **PySchool**: event for teaching Python to high-schoolers using a "escape-room" approach.
+:::
+::: {.column width="35%" .center}
+![](images/pycon2025.jpeg){fig-align="center"}
+:::
+:::
+
+---
+
+### Storytelling and Data Storytelling
+
+::: columns
+::: {.column width="60%" .center}
+* Gave a talk at PyCon US (2024)
+* Talked at Nerdearla Argentina (2024)
+* Gave a workshop at EuroPython (2025)
+:::
+::: {.column width="30%" .center}
+![](images/europycon_2.jpeg){fig-align="center"}
+:::
+:::
+
+---
+
+## IADevs
+
+::: columns
+::: {.column width="40%" .center}
+![](images/iadevs.png){fig-align="center"}
+:::
+::: {.column width="50%" .center}
+As an _"events expert"_, I got invited to co-found another community called "IA Devs".  
+We have organized meetups and two conferences: Santiago 2024, and Valparaíso / Santiago / Concepción 2025.
+
+Follow us: IADevs on LinkedIn and iadevs.cl!
+:::
+:::
+
+---
+
+The "serendipity formula" on action!
+
+* Learn
+* Build
+* Share
+
+---
+
+## The excuses
+
+I don't like to talk,  
+
+. . .
+
+I don't have the time,  
+
+. . .
+
+blah blah blah...
+
+---
+
+## A story about Rubik's cube
+
+![](images/rubik.png){fig-align="center"}
+
+::: {.notes}
+When I was a teenager I played around with a Rubik's cube for a couple of days.
+I learned that I couldn't solve it and leave it at that. A limiting belief was born.
+Time goes on, and 20 years later, my nefew had one and was solving it.
+But I still thought that I wasn't smart enough to solve it.
+Then, later, I was reading a news article where the journalist interviewed a speek cuber,
+who told them it was all a mecanical algorithm that just needed to be learned.
+Boom! I unlearned a belief about myself, and a couple of days later I was solving the cube. 
+:::
+
+---
+
+**You** have to **believe** you can do it **before** you can actually can do it.
+
+::: {.notes}
+I like to tell this story because I think it's significant for many reasons:
+- No one on my circle knew how to solve Rubik's cube. So I though it was a skill that you just had.
+- It was so assumed, firm belief that I didn't even question it. I could have searched how to solve it! But I gave up
+and didn't even try it. You have to believe you can do it before you can actually can do it.
+- I based a core belief based on one particular situation. I never thought of re-evaluating the belief to see if it was still valid.
+:::
+
+---
+
+So now I'm try to _unlearn_ some of the core beliefs I had for myself:
+
+::: columns
+::: {.column width="50%" .center}
+- I'm bad at networking
+- I'm bad at selling
+- I'm bad at music
+- I'm bad at art
+:::
+::: {.column width="50%" .fragment .center}
+![](images/expo.jpeg){fig-align="center" width=300px}
+:::
+:::
+
+::: {.notes}
+I was just not having fun while learning.
+
+Life is very fun when you start questioning the rules of the game. 
+As Morpheus would teach Neo: "Some rules can be bend. Others can be broken".
+:::
+
+---
+
+## In Conclusion
+
+::: columns
+::: {.column width="60%" .incremental .center}
+* Eval your beliefs periodically!
+* Participate on a community
+* Learn, Build, & Share!
+:::
+::: {.column width="20%" .center}
+![](images/4-leaf-clover.png){fig-align="center"}
+:::
+:::
+
